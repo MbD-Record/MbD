@@ -52,8 +52,10 @@ Sections are ordered, and the order is fixed:
 
 ```
 ### Albums -> ### Artists -> ### Tracks -> ### Lists -> ### Labels
-  -> ### Listen Again -> ### To Do
+  -> ### Listen Again -> ### To Do / ### To Listen
 ```
+
+For explicit listening queues in the ongoing year, `### To Listen` is permitted. Named subsections use standalone bold labels, with blank lines on both sides, rather than H4 headings.
 
 **Order within the month:** `2026.md` runs **oldest first**, so new entries go
 at the *end* of the section. Every other year runs newest-first.

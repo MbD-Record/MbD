@@ -41,7 +41,7 @@ still waiting to be heard.
 Months newest-first, except `2026.md` (the ongoing year) which is
 chronological. `2026` is the reference shape, not a special case.
 
-`### To Do` and `### Listen Again` are sections like any other: same card, same
+`### To Do`, `### To Listen` and `### Listen Again` are sections like any other: same card, same
 level. `### Listen Again` is **italic**. On the current year a month may carry
 both; past years still do, and that is expected until §8.
 
@@ -120,7 +120,7 @@ Sections appear in this order:
 
 ```
 ### Albums -> ### Artists -> ### Tracks -> ### Lists -> ### Labels
-  -> ### Listen Again -> ### To Do
+  -> ### Listen Again -> ### To Do / ### To Listen
 ```
 
 `Labels` is a section for record-label listings. It is conceptually a list, so
@@ -138,7 +138,10 @@ it takes the position immediately after `Lists` wherever it appears.
 | `Labels` | To Do | record-label listings; comes straight after `Lists` |
 | `Listen Again` | year pages, To Do | heard again; **italic** |
 | `To Do` | year pages, To Do | not yet heard |
+| `To Listen` | ongoing year | not yet heard; explicit listening queue |
 | `Metal/Hardcore` | To Do | the owner's own genre grouping |
+
+Explicitly requested named groups within `To Do` or `To Listen` use a standalone bold label separated from entry paragraphs by blank lines (e.g. `**Obscure Trip Hop**`).
 
 **No `H4`, anywhere.** If something seems to need a fourth level, it is one of
 the cases in §8, not a new heading level.

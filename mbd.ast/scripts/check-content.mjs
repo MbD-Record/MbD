@@ -253,7 +253,7 @@ for (const file of fs.readdirSync(BLOG).filter((f) => f.endsWith('.md')).sort())
       } else if (depth === 3) {
         if (kind === 'todo' && isMonthHeading(text)) {
           note(file, i + 1, 'todo-legacy-h3', `"${text}" is a month at H3 -- should be an H2 block -- restructure pending`)
-        } else if (!SECTIONS.has(key) && !TODO_ONLY_SECTIONS.has(key)) {
+        } else if (!SECTIONS.has(key) && !TODO_ONLY_SECTIONS.has(key) && !(file === '2026.md' && key === 'to listen')) {
           const banned = BANNED_SECTIONS.has(key) ? ' (banned: it was a note, not a section)' : ''
           fail(file, i + 1, 'section-heading', `unknown section "${text}"${banned}`)
         }
