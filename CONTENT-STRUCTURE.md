@@ -38,8 +38,10 @@ still waiting to be heard.
 ### <Section>      H3, inside that card
 ```
 
-Months newest-first, except `2026.md` (the ongoing year) which is
-chronological. `2026` is the reference shape, not a special case.
+Months newest-first on every year page, including the ongoing year. New months
+are added at the top, matching the owner's original annual text-file practice.
+Preserve entry order within each month. Owner clarification 2026-12-02;
+implementation remains to be corrected.
 
 `### To Do`, `### To Listen` and `### Listen Again` are sections like any other: same card, same
 level. `### Listen Again` is **italic**. On the current year a month may carry
