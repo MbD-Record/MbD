@@ -7,9 +7,12 @@ const dist = new URL('../dist/', import.meta.url);
 const publicLogo = new URL('../public/favicon.svg', import.meta.url);
 const builtLogo = new URL('favicon.svg', dist);
 assert.deepEqual(readFileSync(builtLogo), readFileSync(publicLogo), 'Built logo differs from source');
+const approvedLogo = new URL('../../assets/branding/MbD-logo%20Mod%20Wesito.svg', import.meta.url);
+assert.deepEqual(readFileSync(publicLogo), readFileSync(approvedLogo), 'Public logo must be the exact approved SVG');
 const svg = readFileSync(builtLogo, 'utf8');
-assert.match(svg, /viewBox="110 5 870 870"/, 'Expected square logo viewBox');
-assert.doesNotMatch(svg, /<(?:script|image|text)\b|https?:\/\/(?!www\.w3\.org\/2000\/svg)/i, 'Logo must be self-contained');
+assert.match(svg, /viewBox="0 0 1024 1024"/, 'Expected square approved logo viewBox');
+assert.doesNotMatch(svg, /<(?:script|image|text)\b/i, 'Logo must not require script, raster images or fonts');
+assert.doesNotMatch(svg, /(?:href|src)\s*=\s*["'](?!#)|url\(\s*["']?(?!#)/i, 'Logo must not reference external assets');
 
 function htmlFiles(dir) {
   return readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
