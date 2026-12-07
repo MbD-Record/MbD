@@ -1,0 +1,32 @@
+@property --mbd-d0 { syntax:"<integer>"; inherits:true; initial-value:0; }
+@property --mbd-d1 { syntax:"<integer>"; inherits:true; initial-value:1; }
+@property --mbd-d2 { syntax:"<integer>"; inherits:true; initial-value:2; }
+@property --mbd-d3 { syntax:"<integer>"; inherits:true; initial-value:3; }
+@property --mbd-d4 { syntax:"<integer>"; inherits:true; initial-value:4; }
+@property --mbd-d5 { syntax:"<integer>"; inherits:true; initial-value:5; }
+@property --mbd-d6 { syntax:"<integer>"; inherits:true; initial-value:6; }
+@function --mbd-swap0(--i <integer>, --at <integer>) returns <integer> { result:calc(var(--i) + (15 - var(--i)) * (1 - abs(sign(var(--i) - var(--at))))); }
+@function --mbd-swap1(--i <integer>, --at <integer>) returns <integer> { result:calc(var(--i) + (14 - var(--i)) * (1 - abs(sign(var(--i) - var(--at))))); }
+@function --mbd-swap2(--i <integer>, --at <integer>) returns <integer> { result:calc(var(--i) + (13 - var(--i)) * (1 - abs(sign(var(--i) - var(--at))))); }
+@function --mbd-swap3(--i <integer>, --at <integer>) returns <integer> { result:calc(var(--i) + (12 - var(--i)) * (1 - abs(sign(var(--i) - var(--at))))); }
+@function --mbd-swap4(--i <integer>, --at <integer>) returns <integer> { result:calc(var(--i) + (11 - var(--i)) * (1 - abs(sign(var(--i) - var(--at))))); }
+@function --mbd-swap5(--i <integer>, --at <integer>) returns <integer> { result:calc(var(--i) + (10 - var(--i)) * (1 - abs(sign(var(--i) - var(--at))))); }
+@function --mbd-pick(--i <integer>) returns <color> { result:if(style(--i: 0): #c084fc;style(--i: 1): #f472b6;style(--i: 2): #fb7185;style(--i: 3): #e879f9;style(--i: 4): #a78bfa;style(--i: 5): #818cf8;style(--i: 6): #60a5fa;style(--i: 7): #38bdf8;style(--i: 8): #22d3ee;style(--i: 9): #2dd4bf;style(--i: 10): #34d399;style(--i: 11): #4ade80;style(--i: 12): #a3e635;style(--i: 13): #facc15;style(--i: 14): #fb923c;else: #f87171); }
+@supports (order:random(0,15,1)) and (color:if(style(--i: 0): red; else: blue)) and (color:--mbd-pick(0)) {
+:root {
+--mbd-d0:random(0,15,1);
+--mbd-bg:--mbd-pick(var(--mbd-d0));
+--mbd-d1:random(0,14,1);
+--mbd-1:--mbd-pick(--mbd-swap0(var(--mbd-d1),var(--mbd-d0)));
+--mbd-d2:random(0,13,1);
+--mbd-2:--mbd-pick(--mbd-swap0(--mbd-swap1(var(--mbd-d2),var(--mbd-d1)),var(--mbd-d0)));
+--mbd-d3:random(0,12,1);
+--mbd-3:--mbd-pick(--mbd-swap0(--mbd-swap1(--mbd-swap2(var(--mbd-d3),var(--mbd-d2)),var(--mbd-d1)),var(--mbd-d0)));
+--mbd-d4:random(0,11,1);
+--mbd-4:--mbd-pick(--mbd-swap0(--mbd-swap1(--mbd-swap2(--mbd-swap3(var(--mbd-d4),var(--mbd-d3)),var(--mbd-d2)),var(--mbd-d1)),var(--mbd-d0)));
+--mbd-d5:random(0,10,1);
+--mbd-5:--mbd-pick(--mbd-swap0(--mbd-swap1(--mbd-swap2(--mbd-swap3(--mbd-swap4(var(--mbd-d5),var(--mbd-d4)),var(--mbd-d3)),var(--mbd-d2)),var(--mbd-d1)),var(--mbd-d0)));
+--mbd-d6:random(0,9,1);
+--mbd-blog:--mbd-pick(--mbd-swap0(--mbd-swap1(--mbd-swap2(--mbd-swap3(--mbd-swap4(--mbd-swap5(var(--mbd-d6),var(--mbd-d5)),var(--mbd-d4)),var(--mbd-d3)),var(--mbd-d2)),var(--mbd-d1)),var(--mbd-d0)));
+}
+}
