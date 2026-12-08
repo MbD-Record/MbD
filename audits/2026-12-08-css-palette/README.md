@@ -26,3 +26,7 @@ No demonstrated net performance improvement. CSS eliminates script execution but
 
 ## Next qualification
 Test an optimized CSS formulation against existing generator and a static control on actual built home, year and To Do routes. Verify fresh full loads, back/forward and Astro client-side navigation, first paint, color inheritance, no JS and browser fallback. Pin environment, compare paired cold/warm loads and CPU profiles (style/layout/script/paint, total main thread, bytes); establish smallest useful effect and uncertainty. Preserve the 16-color contrast and sharing rules. Compare a smaller JS partial shuffle as additional control, not as a CSS-only solution.
+
+## Follow-on research
+
+[Performance and specialization plan](PERFORMANCE-SPECIALIZATION-PLAN.md) links existing evidence to the cross-project protocol; no new run or adoption decision.
