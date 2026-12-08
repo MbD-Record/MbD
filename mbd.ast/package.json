@@ -13,9 +13,10 @@
     "preview": "astro preview",
     "astro": "astro",
     "check:content": "node scripts/check-content.mjs",
-    "verify": "npm run check:content && npm run check && npm run build && npm run check:branding",
+    "verify": "npm run check:content && npm run check && npm run build && npm run check:branding && npm run check:palette",
     "enrich": "node scripts/enrich.mjs",
-    "check:branding": "node scripts/check-branding.mjs"
+    "check:branding": "node scripts/check-branding.mjs",
+    "check:palette": "node scripts/check-palette.mjs"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.3",

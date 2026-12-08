@@ -46,6 +46,9 @@ jobs:
       - name: Verify shared branding
         run: npm run check:branding
 
+      - name: Verify shared CSS palette
+        run: npm run check:palette
+
       - name: Confirm entries still render as rows
         # A row count of zero means the rehype pass silently stopped matching,
         # which would otherwise ship a site of plain prose. Slugs come from the

@@ -1,3 +1,5 @@
+@import './palette.css';
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -121,8 +123,8 @@ html {
 }
 
 /* ---- Randomised palette -------------------------------------------------
-   Colours are written onto :root at runtime by the inline script in <head>.
-   The fallbacks here are what a visitor sees if JavaScript is off.
+   Colours are calculated by the shared stylesheet (palette.css).
+   Fixed fallbacks apply when native CSS sampling is unsupported.
    Text is black everywhere: the whole palette is light enough that black is
    always the higher-contrast choice. */
 
